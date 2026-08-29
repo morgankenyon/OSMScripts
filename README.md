@@ -42,7 +42,7 @@ Rest of the data in [roadsWithMissingLaneCount.csv](/data/roadsWithMissingLaneCo
 |Commercial Boulevard East / South Commercial Boulevard  |     0.7720 mi | 32.620578 | -97.131068    |   tertiary |
 |West Division Street   |    0.7679 mi | 32.731900  |-97.172255   |     primary |
 |West Division Street   |    0.7679 mi | 32.731900 | -97.172255   |     primary |
-|Unnamed Street   |    0.6891 mi | 32.761749 -97.064021 | motorway_link |
+|Unnamed Street   |    0.6891 mi | 32.761749 | -97.064021 | motorway_link |
 |East Interstate 30    |   0.6628 mi | 32.760190 | -97.064658   |   secondary |
 |Unnamed Street    |   0.6559 mi | 32.759996 | -97.052038 |motorway_link |
 |Hidden Oaks Lane / Bateman Way    |   0.6315 mi  |32.661727  |-97.190007  |  residential |
